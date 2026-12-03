@@ -1,0 +1,170 @@
+[
+  {
+    "after": "embedded screenshot",
+    "before": "embedded screenshot",
+    "caption": "Initial image was not supplied for this run",
+    "curveRun": "2",
+    "peak": "2.8246159458499824",
+    "run": "2"
+  },
+  {
+    "after": "embedded screenshot",
+    "before": "embedded screenshot",
+    "caption": "Pre-pull source: 2:2+94_pre.png",
+    "curveRun": "4",
+    "peak": "3.4461080092992145",
+    "run": "4"
+  },
+  {
+    "after": "embedded screenshot",
+    "before": "embedded screenshot",
+    "caption": "Pre-pull source: 2:106+2+pre.png",
+    "curveRun": "5",
+    "peak": "3.8752596966691786",
+    "run": "5"
+  },
+  {
+    "after": "embedded screenshot",
+    "before": "embedded screenshot",
+    "caption": "Pre-pull source: 5:93+5_pre.png",
+    "curveRun": "6",
+    "peak": "3.2862455187317967",
+    "run": "6"
+  },
+  {
+    "after": "embedded screenshot",
+    "before": "embedded screenshot",
+    "caption": "Pre-pull source: 5:5+90_pre.png",
+    "curveRun": "7",
+    "peak": "2.526090886485517",
+    "run": "7"
+  },
+  {
+    "after": "embedded screenshot",
+    "before": "embedded screenshot",
+    "caption": "Pre-pull source: 5:5+91_pre.png",
+    "curveRun": "10",
+    "peak": "3.719102927031896",
+    "run": "10"
+  },
+  {
+    "after": "embedded screenshot",
+    "before": "embedded screenshot",
+    "caption": "Pre-pull source: 97+10_pre.png",
+    "curveRun": "11",
+    "peak": "2.106676148083774",
+    "run": "11"
+  },
+  {
+    "after": "embedded screenshot",
+    "before": "embedded screenshot",
+    "caption": "Pre-pull source: 10:10+105_pre.png",
+    "curveRun": "12",
+    "peak": "3.1262758973578513",
+    "run": "12"
+  },
+  {
+    "after": "embedded screenshot",
+    "before": "embedded screenshot",
+    "caption": "Pre-pull source: 10:10+94_pre.png",
+    "curveRun": "13",
+    "peak": "3.1713384192642864",
+    "run": "13"
+  },
+  {
+    "after": "embedded screenshot",
+    "before": "embedded screenshot",
+    "caption": "Pre-pull source: 15:15+87_pre.png",
+    "curveRun": "14",
+    "peak": "2.3229673546100016",
+    "run": "14"
+  },
+  {
+    "after": "embedded screenshot",
+    "before": "embedded screenshot",
+    "caption": "Pre-pull source: 15:15+89_pre.png",
+    "curveRun": "15",
+    "peak": "2.091419113554361",
+    "run": "15"
+  },
+  {
+    "after": "embedded screenshot",
+    "before": "embedded screenshot",
+    "caption": "Pre-pull source: 15:15+89_pre.png",
+    "curveRun": "16",
+    "peak": "2.565439480347234",
+    "run": "16"
+  },
+  {
+    "after": "embedded screenshot",
+    "before": "embedded screenshot",
+    "caption": "Pre-pull source: 20:20+85_pre.png",
+    "curveRun": "17",
+    "peak": "1.8995667450328422",
+    "run": "17"
+  },
+  {
+    "after": "embedded screenshot",
+    "before": "embedded screenshot",
+    "caption": "Pre-pull source: 20:20+81_pre.png",
+    "curveRun": "19",
+    "peak": "2.5923703905013045",
+    "run": "19"
+  },
+  {
+    "after": "assets/run20-recording.gif",
+    "before": "assets/run20-recording.gif",
+    "caption": "Original GIF, playing from the recording start; no separate pre image supplied.",
+    "curveRun": "20",
+    "peak": "2.655680134372178",
+    "run": "20"
+  },
+  {
+    "after": "assets/run21-recording.gif",
+    "before": "assets/run21-recording.gif",
+    "caption": "Original GIF, playing from the recording start; no separate pre image supplied.",
+    "curveRun": "21",
+    "peak": "3.216339560056252",
+    "run": "21"
+  },
+  {
+    "after": "assets/run22-recording.gif",
+    "before": "assets/run22-recording.gif",
+    "caption": "Original GIF, playing from the recording start; no separate pre image supplied.",
+    "curveRun": "22",
+    "peak": "2.652510095482141",
+    "run": "22"
+  },
+  {
+    "after": "assets/run23-recording.gif",
+    "before": "assets/run23-recording.gif",
+    "caption": "Original GIF, playing from the recording start; no separate pre image supplied.",
+    "curveRun": "23",
+    "peak": "3.556297097586485",
+    "run": "23"
+  },
+  {
+    "after": "assets/run25-recording.gif",
+    "before": "assets/run25-recording.gif",
+    "caption": "Original GIF, playing from the recording start; no separate pre image supplied.",
+    "curveRun": "25",
+    "peak": "2.9017531448357707",
+    "run": "25"
+  },
+  {
+    "after": "assets/run26-recording.gif",
+    "before": "assets/run26-recording.gif",
+    "caption": "Original GIF, playing from the recording start; no separate pre image supplied.",
+    "curveRun": "26",
+    "peak": "1.9888519306233816",
+    "run": "26"
+  },
+  {
+    "after": "assets/run27-recording.gif",
+    "before": "assets/run27-recording.gif",
+    "caption": "Original GIF, playing from the recording start; no separate pre image supplied.",
+    "curveRun": "27",
+    "peak": "2.0968356908920547",
+    "run": "27"
+  }
+]

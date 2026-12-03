@@ -1,0 +1,4 @@
+# Mac and editor files
+.DS_Store
+# backups made while editing
+*.bak

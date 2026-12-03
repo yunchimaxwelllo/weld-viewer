@@ -1,0 +1,15 @@
+{
+  "sheets": [
+    "Fit and selected runs",
+    "Run records",
+    "Curve data"
+  ],
+  "original_curve_readings": 231847,
+  "original_runs": 27,
+  "selected_runs": 21,
+  "cached_fit_formulas_match": true,
+  "run27_peak_A_preserved": true,
+  "run27_artifact_B_analysis_blank": true,
+  "formula_errors": 0,
+  "xlsx_size_bytes": 9343843
+}

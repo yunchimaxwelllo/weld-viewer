@@ -1,0 +1,33 @@
+{
+  "artifactToggle": {
+    "afterGif": "assets/run27-recording.gif?play=1",
+    "beforeGif": "assets/run27-recording.gif?play=1",
+    "checked": true,
+    "curves": 4,
+    "imageWidth": 976,
+    "peak": "2.0968356908920547"
+  },
+  "fitModels": [
+    {
+      "equation": "σ = 3.5110 exp(−0.02614P) · R² = 0.527 · n = 21",
+      "model": "exponential",
+      "validation": "Leave-one-run-out RMSE: 0.437 (LJ unit)"
+    },
+    {
+      "equation": "σ = 3.4808(1 − P/100)^2.3496 · R² = 0.525 · n = 21",
+      "model": "power",
+      "validation": "Leave-one-run-out RMSE: 0.439 (LJ unit)"
+    },
+    {
+      "equation": "σ = 3.5801 -0.11257P +0.002076P² · R² = 0.530 · n = 21",
+      "model": "quadratic",
+      "validation": "Leave-one-run-out RMSE: 0.470 (LJ unit)"
+    },
+    {
+      "equation": "σ = 3.4395 − 0.07019P · R² = 0.521 · n = 21",
+      "model": "linear",
+      "validation": "Leave-one-run-out RMSE: 0.442 (LJ unit)"
+    }
+  ],
+  "allDots": 21
+}

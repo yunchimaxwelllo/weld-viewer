@@ -1,0 +1,600 @@
+[
+  {
+    "run": 2,
+    "before": null,
+    "after": {
+      "src": "assets/run02-after-joint.jpg",
+      "full": "assets/run02-after-full.png",
+      "source_file": "run 2 /14+84_post.png",
+      "frame": null,
+      "crop_box_pixels": [
+        639,
+        467,
+        1562,
+        874
+      ]
+    },
+    "initial_caption": "Initial image was not supplied for this run",
+    "after_caption": "Post-pull screenshot"
+  },
+  {
+    "run": 4,
+    "before": {
+      "src": "assets/run04-before-joint.jpg",
+      "full": "assets/run04-before-full.png",
+      "source_file": "run 4/2:2+94_pre.png",
+      "frame": null,
+      "crop_box_pixels": [
+        708,
+        446,
+        1685,
+        858
+      ]
+    },
+    "after": {
+      "src": "assets/run04-after-joint.jpg",
+      "full": "assets/run04-after-full.png",
+      "source_file": "run 4/2:2+94_post.png",
+      "frame": null,
+      "crop_box_pixels": [
+        520,
+        256,
+        1523,
+        1134
+      ]
+    },
+    "initial_caption": "Pre-pull screenshot",
+    "after_caption": "Post-pull screenshot"
+  },
+  {
+    "run": 5,
+    "before": {
+      "src": "assets/run05-before-joint.jpg",
+      "full": "assets/run05-before-full.png",
+      "source_file": "run 5/2:106+2+pre.png",
+      "frame": null,
+      "crop_box_pixels": [
+        659,
+        558,
+        1534,
+        960
+      ]
+    },
+    "after": {
+      "src": "assets/run05-after-joint.jpg",
+      "full": "assets/run05-after-full.png",
+      "source_file": "run 5/post.png",
+      "frame": null,
+      "crop_box_pixels": [
+        633,
+        518,
+        1552,
+        949
+      ]
+    },
+    "initial_caption": "Pre-pull screenshot",
+    "after_caption": "Post-pull screenshot"
+  },
+  {
+    "run": 6,
+    "before": {
+      "src": "assets/run06-before-joint.jpg",
+      "full": "assets/run06-before-full.png",
+      "source_file": "run6/5:93+5_pre.png",
+      "frame": null,
+      "crop_box_pixels": [
+        506,
+        328,
+        1481,
+        1136
+      ]
+    },
+    "after": {
+      "src": "assets/run06-after-joint.jpg",
+      "full": "assets/run06-after-full.png",
+      "source_file": "run6/break.png",
+      "frame": null,
+      "crop_box_pixels": [
+        686,
+        548,
+        1679,
+        946
+      ]
+    },
+    "initial_caption": "Pre-pull screenshot",
+    "after_caption": "Post-pull screenshot"
+  },
+  {
+    "run": 7,
+    "before": {
+      "src": "assets/run07-before-joint.jpg",
+      "full": "assets/run07-before-full.png",
+      "source_file": "run 7/5:5+90_pre.png",
+      "frame": null,
+      "crop_box_pixels": [
+        661,
+        547,
+        1536,
+        954
+      ]
+    },
+    "after": {
+      "src": "assets/run07-after-joint.jpg",
+      "full": "assets/run07-after-full.png",
+      "source_file": "run 7/Screenshot 2026-12-02 at 2.42.54\u202fPM.png",
+      "frame": null,
+      "crop_box_pixels": [
+        649,
+        554,
+        1552,
+        966
+      ]
+    },
+    "initial_caption": "Pre-pull screenshot",
+    "after_caption": "Post-pull screenshot"
+  },
+  {
+    "run": 10,
+    "before": {
+      "src": "assets/run10-before-joint.jpg",
+      "full": "assets/run10-before-full.png",
+      "source_file": "run 10/5:5+91_pre.png",
+      "frame": null,
+      "crop_box_pixels": [
+        661,
+        564,
+        1536,
+        966
+      ]
+    },
+    "after": {
+      "src": "assets/run10-after-joint.jpg",
+      "full": "assets/run10-after-full.png",
+      "source_file": "run 10/post.png",
+      "frame": null,
+      "crop_box_pixels": [
+        639,
+        608,
+        1546,
+        1006
+      ]
+    },
+    "initial_caption": "Pre-pull screenshot",
+    "after_caption": "Post-pull screenshot"
+  },
+  {
+    "run": 11,
+    "before": {
+      "src": "assets/run11-before-joint.jpg",
+      "full": "assets/run11-before-full.png",
+      "source_file": "run 11/97+10_pre.png",
+      "frame": null,
+      "crop_box_pixels": [
+        706,
+        554,
+        1683,
+        952
+      ]
+    },
+    "after": {
+      "src": "assets/run11-after-joint.jpg",
+      "full": "assets/run11-after-full.png",
+      "source_file": "run 11/post.png",
+      "frame": null,
+      "crop_box_pixels": [
+        639,
+        588,
+        1546,
+        1004
+      ]
+    },
+    "initial_caption": "Pre-pull screenshot",
+    "after_caption": "Post-pull screenshot"
+  },
+  {
+    "run": 12,
+    "before": {
+      "src": "assets/run12-before-joint.jpg",
+      "full": "assets/run12-before-full.png",
+      "source_file": "run 12/10:10+105_pre.png",
+      "frame": null,
+      "crop_box_pixels": [
+        659,
+        550,
+        1534,
+        962
+      ]
+    },
+    "after": {
+      "src": "assets/run12-after-joint.jpg",
+      "full": "assets/run12-after-full.png",
+      "source_file": "run 12/post.png",
+      "frame": null,
+      "crop_box_pixels": [
+        523,
+        238,
+        1540,
+        1192
+      ]
+    },
+    "initial_caption": "Pre-pull screenshot",
+    "after_caption": "Post-pull screenshot"
+  },
+  {
+    "run": 13,
+    "before": {
+      "src": "assets/run13-before-joint.jpg",
+      "full": "assets/run13-before-full.png",
+      "source_file": "run 13/10:10+94_pre.png",
+      "frame": null,
+      "crop_box_pixels": [
+        657,
+        560,
+        1532,
+        958
+      ]
+    },
+    "after": {
+      "src": "assets/run13-after-joint.jpg",
+      "full": "assets/run13-after-full.png",
+      "source_file": "run 13/post.png",
+      "frame": null,
+      "crop_box_pixels": [
+        648,
+        554,
+        1565,
+        956
+      ]
+    },
+    "initial_caption": "Pre-pull screenshot",
+    "after_caption": "Post-pull screenshot"
+  },
+  {
+    "run": 14,
+    "before": {
+      "src": "assets/run14-before-joint.jpg",
+      "full": "assets/run14-before-full.png",
+      "source_file": "run 14/15:15+87_pre.png",
+      "frame": null,
+      "crop_box_pixels": [
+        503,
+        375,
+        1480,
+        1188
+      ]
+    },
+    "after": {
+      "src": "assets/run14-after-joint.jpg",
+      "full": "assets/run14-after-full.png",
+      "source_file": "run 14/post.png",
+      "frame": null,
+      "crop_box_pixels": [
+        510,
+        339,
+        1507,
+        1185
+      ]
+    },
+    "initial_caption": "Pre-pull screenshot",
+    "after_caption": "Post-pull screenshot"
+  },
+  {
+    "run": 15,
+    "before": {
+      "src": "assets/run15-before-joint.jpg",
+      "full": "assets/run15-before-full.png",
+      "source_file": "run 15/15:15+89_pre.png",
+      "frame": null,
+      "crop_box_pixels": [
+        503,
+        321,
+        1480,
+        1128
+      ]
+    },
+    "after": {
+      "src": "assets/run15-after-joint.jpg",
+      "full": "assets/run15-after-full.png",
+      "source_file": "run 15/post.png",
+      "frame": null,
+      "crop_box_pixels": [
+        511,
+        366,
+        1526,
+        1190
+      ]
+    },
+    "initial_caption": "Pre-pull screenshot",
+    "after_caption": "Post-pull screenshot"
+  },
+  {
+    "run": 16,
+    "before": {
+      "src": "assets/run16-before-joint.jpg",
+      "full": "assets/run16-before-full.png",
+      "source_file": "run 16/15:15+89_pre.png",
+      "frame": null,
+      "crop_box_pixels": [
+        495,
+        384,
+        1472,
+        1192
+      ]
+    },
+    "after": {
+      "src": "assets/run16-after-joint.jpg",
+      "full": "assets/run16-after-full.png",
+      "source_file": "run 16/post.png",
+      "frame": null,
+      "crop_box_pixels": [
+        630,
+        596,
+        1547,
+        1008
+      ]
+    },
+    "initial_caption": "Pre-pull screenshot",
+    "after_caption": "Post-pull screenshot"
+  },
+  {
+    "run": 17,
+    "before": {
+      "src": "assets/run17-before-joint.jpg",
+      "full": "assets/run17-before-full.png",
+      "source_file": "run 17/20:20+85_pre.png",
+      "frame": null,
+      "crop_box_pixels": [
+        510,
+        384,
+        1485,
+        1186
+      ]
+    },
+    "after": {
+      "src": "assets/run17-after-joint.jpg",
+      "full": "assets/run17-after-full.png",
+      "source_file": "run 17/post.png",
+      "frame": null,
+      "crop_box_pixels": [
+        633,
+        582,
+        1552,
+        1013
+      ]
+    },
+    "initial_caption": "Pre-pull screenshot",
+    "after_caption": "Post-pull screenshot"
+  },
+  {
+    "run": 19,
+    "before": {
+      "src": "assets/run19-before-joint.jpg",
+      "full": "assets/run19-before-full.png",
+      "source_file": "run 19/20:20+81_pre.png",
+      "frame": null,
+      "crop_box_pixels": [
+        520,
+        336,
+        1495,
+        1144
+      ]
+    },
+    "after": {
+      "src": "assets/run19-after-joint.jpg",
+      "full": "assets/run19-after-full.png",
+      "source_file": "run 19/post.png",
+      "frame": null,
+      "crop_box_pixels": [
+        644,
+        604,
+        1557,
+        1016
+      ]
+    },
+    "initial_caption": "Pre-pull screenshot",
+    "after_caption": "Post-pull screenshot"
+  },
+  {
+    "run": 20,
+    "before": {
+      "src": "assets/run20-before-joint.jpg",
+      "full": "assets/run20-before-full.png",
+      "source_file": "run 20/4:4+101.gif",
+      "frame": 0,
+      "crop_box_pixels": [
+        328,
+        238,
+        766,
+        436
+      ]
+    },
+    "after": {
+      "src": "assets/run20-after-joint.jpg",
+      "full": "assets/run20-after-full.png",
+      "source_file": "run 20/4:4+101.gif",
+      "frame": 1288,
+      "crop_box_pixels": [
+        313,
+        228,
+        781,
+        434
+      ]
+    },
+    "initial_caption": "First GIF frame; exact pre-pull frame is not identified",
+    "after_caption": "Final GIF frame (1288); not synchronized to the curve"
+  },
+  {
+    "run": 21,
+    "before": {
+      "src": "assets/run21-before-joint.jpg",
+      "full": "assets/run21-before-full.png",
+      "source_file": "run 21/2:2+98.gif",
+      "frame": 0,
+      "crop_box_pixels": [
+        328,
+        238,
+        766,
+        436
+      ]
+    },
+    "after": {
+      "src": "assets/run21-after-joint.jpg",
+      "full": "assets/run21-after-full.png",
+      "source_file": "run 21/2:2+98.gif",
+      "frame": 1471,
+      "crop_box_pixels": [
+        311,
+        208,
+        783,
+        436
+      ]
+    },
+    "initial_caption": "First GIF frame; exact pre-pull frame is not identified",
+    "after_caption": "Final GIF frame (1471); not synchronized to the curve"
+  },
+  {
+    "run": 22,
+    "before": {
+      "src": "assets/run22-before-joint.jpg",
+      "full": "assets/run22-before-full.png",
+      "source_file": "run 22/4:4+113.gif",
+      "frame": 0,
+      "crop_box_pixels": [
+        328,
+        238,
+        766,
+        436
+      ]
+    },
+    "after": {
+      "src": "assets/run22-after-joint.jpg",
+      "full": "assets/run22-after-full.png",
+      "source_file": "run 22/4:4+113.gif",
+      "frame": 919,
+      "crop_box_pixels": [
+        320,
+        217,
+        774,
+        434
+      ]
+    },
+    "initial_caption": "First GIF frame; exact pre-pull frame is not identified",
+    "after_caption": "Final GIF frame (919); not synchronized to the curve"
+  },
+  {
+    "run": 23,
+    "before": {
+      "src": "assets/run23-before-joint.jpg",
+      "full": "assets/run23-before-full.png",
+      "source_file": "run 23/4:94+4.gif",
+      "frame": 0,
+      "crop_box_pixels": [
+        299,
+        255,
+        698,
+        470
+      ]
+    },
+    "after": {
+      "src": "assets/run23-after-joint.jpg",
+      "full": "assets/run23-after-full.png",
+      "source_file": "run 23/4:94+4.gif",
+      "frame": 761,
+      "crop_box_pixels": [
+        312,
+        251,
+        750,
+        468
+      ]
+    },
+    "initial_caption": "First GIF frame; exact pre-pull frame is not identified",
+    "after_caption": "Final GIF frame (761); not synchronized to the curve"
+  },
+  {
+    "run": 25,
+    "before": {
+      "src": "assets/run25-before-joint.jpg",
+      "full": "assets/run25-before-full.png",
+      "source_file": "run 25/4:4+98.gif",
+      "frame": 0,
+      "crop_box_pixels": [
+        317,
+        255,
+        745,
+        470
+      ]
+    },
+    "after": {
+      "src": "assets/run25-after-joint.jpg",
+      "full": "assets/run25-after-full.png",
+      "source_file": "run 25/4:4+98.gif",
+      "frame": 1171,
+      "crop_box_pixels": [
+        302,
+        213,
+        757,
+        469
+      ]
+    },
+    "initial_caption": "First GIF frame; exact pre-pull frame is not identified",
+    "after_caption": "Final GIF frame (1171); not synchronized to the curve"
+  },
+  {
+    "run": 26,
+    "before": {
+      "src": "assets/run26-before-joint.jpg",
+      "full": "assets/run26-before-full.png",
+      "source_file": "run 26/20:20+104.gif",
+      "frame": 0,
+      "crop_box_pixels": [
+        317,
+        255,
+        745,
+        470
+      ]
+    },
+    "after": {
+      "src": "assets/run26-after-joint.jpg",
+      "full": "assets/run26-after-full.png",
+      "source_file": "run 26/20:20+104.gif",
+      "frame": 664,
+      "crop_box_pixels": [
+        311,
+        253,
+        751,
+        466
+      ]
+    },
+    "initial_caption": "First GIF frame; exact pre-pull frame is not identified",
+    "after_caption": "Final GIF frame (664); not synchronized to the curve"
+  },
+  {
+    "run": 27,
+    "before": {
+      "src": "assets/run27-before-joint.jpg",
+      "full": "assets/run27-before-full.png",
+      "source_file": "run 27/20:100+20.gif",
+      "frame": 0,
+      "crop_box_pixels": [
+        311,
+        253,
+        751,
+        466
+      ]
+    },
+    "after": {
+      "src": "assets/run27-after-joint.jpg",
+      "full": "assets/run27-after-full.png",
+      "source_file": "run 27/20:100+20.gif",
+      "frame": 742,
+      "crop_box_pixels": [
+        312,
+        244,
+        750,
+        466
+      ]
+    },
+    "initial_caption": "First GIF frame; exact pre-pull frame is not identified",
+    "after_caption": "Final GIF frame (742); not synchronized to the curve"
+  }
+]

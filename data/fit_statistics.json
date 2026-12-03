@@ -1,0 +1,19 @@
+{
+  "n": 21,
+  "slope": -0.07018901530876587,
+  "intercept": 3.4395237756545827,
+  "r_squared": 0.52149075855562,
+  "pearson_r": -0.7221431704001776,
+  "ols_p_value": 0.000218674798918509,
+  "spearman_rho": -0.7424488861859581,
+  "spearman_p_value": 0.00011610255838404096,
+  "slope_standard_error": 0.015424610487703863,
+  "slope_ci95_low": -0.10247309608940802,
+  "slope_ci95_high": -0.03790493452812371,
+  "residual_rmse": 0.40060898693362645,
+  "observed_porosity_min": 1.8518518518518519,
+  "observed_porosity_max": 19.801980198019802,
+  "stress_change_per_10_percentage_points": -0.7018901530876587,
+  "equation": "peak_stress = intercept + slope * porosity_percent",
+  "interpretation_scope": "Descriptive fit conditional on the selected 21 runs and confirmed artifact correction; not a causal or population-strength calibration."
+}

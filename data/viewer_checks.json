@@ -1,0 +1,12 @@
+{
+  "method": "Local controller tests; additional real browser checks recorded in browser_click_checks.json and browser_feature_checks.json",
+  "runs_checked": 21,
+  "point_click_handlers": "passed",
+  "dropdown": "passed",
+  "peak_markers": "passed",
+  "media_links": "passed",
+  "run2_missing_before": "passed",
+  "run27_artifact_toggle": "passed",
+  "four_fit_models": "passed",
+  "browser_visual_check": "21 real dot clicks passed; GIF loads/restarts, LJ axes, pre-file selection, full-image dialog and model switching passed"
+}
