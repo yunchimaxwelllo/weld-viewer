@@ -1,6 +1,6 @@
 {
   "method": "Local controller tests; additional real browser checks recorded in browser_click_checks.json and browser_feature_checks.json",
-  "runs_checked": 21,
+  "runs_checked": 30,
   "point_click_handlers": "passed",
   "dropdown": "passed",
   "peak_markers": "passed",
@@ -8,5 +8,5 @@
   "run2_missing_before": "passed",
   "run27_artifact_toggle": "passed",
   "four_fit_models": "passed",
-  "browser_visual_check": "21 real dot clicks passed; GIF loads/restarts, LJ axes, pre-file selection, full-image dialog and model switching passed"
+  "browser_visual_check": "All 30 actual scatter-point controls activated with keyboard; new-run mouse clicks, GIF loading, fit switching and Run 27 correction verified."
 }

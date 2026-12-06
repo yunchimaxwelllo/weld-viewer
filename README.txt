@@ -1,50 +1,38 @@
-WELD POROSITY AND STRENGTH
+UTS vs Porosity
 
-Open interactive_weld_viewer.html in a web browser. It embeds the chart code,
-numerical data and screenshots. Keep assets beside it for the original GIFs.
-index.html is the smaller equivalent viewer that uses the companion assets.
-Both viewers work offline. The ZIP includes all required local files.
-Click a scatter point, or choose a run from the dropdown, to inspect its curve
-and available initial/after state images. A red diamond marks the selected peak.
-Click a state image to open its complete recorded frame.
+Updated 2026-12-06: 40 recorded runs, 30 included in the scatter plot.
+Includes new runs 28–40. Earlier exclusions remain: Run 9 invalid; Runs 3,
+11, 18, 19, 24, 29, 34 excluded by the experimenter; Runs 1 and 8 have no changing-strain data.
+Run 27 retains peak A, with confirmed artifacts B/C excluded as before.
+Run 40 uses 11 removed + 86 remaining atoms, confirmed by the experimenter.
 
-porosity_linear_fit.pdf / .png / .svg: clean Seaborn figure.
-consolidated_weld_data.xlsx: selected-run fit, all 27 run records, and all
-231,847 original curve readings with separate nonnegative and analysis columns.
-data/all_curve_data.csv: the same original/cleaned curve readings as a flat table.
+Linear fit: UTS = 3.6629628281 - 0.0902073225 * porosity_percent
+R squared = 0.5710120676. Stress axes use LJ unit.
 
-Fit: peak stress = 3.4395237757 - 0.0701890153 * porosity_percent
-R squared = 0.5214907586; n = 21 selected runs.
-The plot y-axes use (LJ unit). The numerical stress values have not changed.
+Open interactive_weld_viewer.html. Click a point or select a run to inspect
+its stress–strain curve and specimen. Static initial states always use the
+pre file. GIF runs use one panel playing the complete original recording.
+Keep assets/ alongside the HTML for GIF playback. porosity_vs_UTS.html is
+the lightweight equivalent. index.html forwards to the interactive viewer.
+The plots have no gridlines, no error bars, and no per-dot text labels.
 
-Fit model selector: linear, exponential, relative-density power law, quadratic.
-All fits minimize untransformed-stress squared errors on the same 21 runs.
-Leave-one-run-out RMSE (LJ unit), lower is better:
-  Exponential: 0.43723; R2 0.52697
-  Relative-density power: 0.43854; R2 0.52510
-  Linear: 0.44170; R2 0.52149
-  Quadratic: 0.46958; R2 0.52970
-Exponential improves the linear prediction error by only about 1%. Linear
-remains a reasonable primary fit. Quadratic has worse held-out prediction.
-Full coefficients and statistics: data/model_comparison.csv and .json.
+The workbook and CSV exports preserve all 343,720 original curve readings,
+including negative stress and zero strain, in raw columns. The established
+analysis selects nonnegative stress where recorded strain >1e-9, with the
+confirmed Run 27 correction. Runs 11, 19, 29 and 34 are additionally excluded at the experimenter’s request on 2026-12-06.
+Porosity = removed/(removed+remaining). It is a nominal atom-count fraction.
+The current fit already excludes Run 11. The older what-if URL uses the same current selection.
 
-Porosity is removed/(removed+remaining), not image-derived geometric pore area.
-The peak definition and all previous run exclusions remain unchanged.
-The fit is descriptive and conditional on the chosen exclusions/artifact correction.
-See the workbook notes for the complete rules. The viewer has no data-definitions
-section, as requested.
-
-Images: the initial screenshot always comes from the supplied pre file, never a
-middle image. GIF-only runs play the original complete animation in both panels,
-restarting when selected. These are the same recording, not separate pre/post
-snapshots; no exact cooled pre-pull image was supplied for those runs. Run 2 has
-no initial image. Screenshot crops link to their complete frames in a dialog.
-
-Validation: original numerical file hashes verified; every selected peak checked
-against the cleaned readings; independent OLS calculations agree. All 21 point
-selection handlers, image links, peak markers and the Run 27 artifact toggle
-were checked with local controller tests and actual browser clicks on all 21
-dots. Model selection, both LJ axes, GIF loading/restarting, pre-file provenance,
-and the Run 27 artifact toggle were also checked in the live browser preview.
+Rebuild numerical data and Seaborn plot (Python dependencies in requirements.txt):
+  python scripts/rebuild.py --source "/path/to/data run"
+  python scripts/compare_models.py
+  python scripts/compare_models.py --exclude-run11
+  python scripts/make_single_html.py
+  python scripts/make_single_html.py --exclude-run11
+To rebuild the workbook with the Artifact Tool JavaScript runtime:
+  node scripts/build_workbook.mjs
+  python scripts/finalize_workbook.py
+Then rebuild the HTML and publish.
+Use scripts/publish.sh after reviewing the regenerated files.
 
 No original experiment files were modified.

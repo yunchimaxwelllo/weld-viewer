@@ -2,3 +2,10 @@
 .DS_Store
 # backups made while editing
 *.bak
+
+# Local build files
+node_modules/
+__pycache__/
+*.pyc
+*.inspect.ndjson
+data/curve_rows.jsonl

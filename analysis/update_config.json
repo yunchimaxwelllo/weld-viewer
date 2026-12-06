@@ -1,0 +1,49 @@
+{
+  "run40_counts": {
+    "removed": 11,
+    "remaining": 86,
+    "confirmed_by": "User, 2026-12-06"
+  },
+  "excluded_runs": [
+    3,
+    11,
+    18,
+    19,
+    24,
+    29,
+    34
+  ],
+  "invalid_runs": [
+    9
+  ],
+  "no_loading_runs": [
+    1,
+    8
+  ],
+  "run27_omitted_source_lines": [
+    6418,
+    6464
+  ],
+  "run27_expected_peak": 2.0968356908920547,
+  "category_edges": [
+    0,
+    3,
+    8,
+    12,
+    16,
+    20.000001
+  ],
+  "category_labels": [
+    "<3%",
+    "3\u20138%",
+    "8\u201312%",
+    "12\u201316%",
+    "16\u201320%"
+  ],
+  "exclusion_notes": {
+    "11": "9.35% porosity, excluded by experimenter 2026-12-06",
+    "19": "19.80% porosity, excluded by experimenter 2026-12-06",
+    "29": "11.58% porosity, excluded by experimenter 2026-12-06",
+    "34": "14.00% porosity, excluded by experimenter 2026-12-06"
+  }
+}
