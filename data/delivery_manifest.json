@@ -1,8 +1,8 @@
 [
   {
     "file": ".gitignore",
-    "bytes": 161,
-    "sha256": "09dca75395d195ee5399f6875cd17b25a91afa953fe50f35998fbf943b1334a4"
+    "bytes": 252,
+    "sha256": "5700311545ed15687c99972c1e944d200e0515f5bb0e47e4cf6085eeb46b907f"
   },
   {
     "file": ".nojekyll",
@@ -11,8 +11,8 @@
   },
   {
     "file": "README.txt",
-    "bytes": 2096,
-    "sha256": "865c1f75a233b10eb9672c57ac77d78e3613086d04298ab09be61cb8bb7a127e"
+    "bytes": 2175,
+    "sha256": "584352502306eb5fbd3dde3a5621160ecb684dd2fcdcec8ed2bda38c8749a59f"
   },
   {
     "file": "analysis/baseline_runs.json",
@@ -550,11 +550,6 @@
     "sha256": "89d732ba9812fca3b8ead02c5f2e84d7c1296c3d8eb2e652317d248cf630d956"
   },
   {
-    "file": "consolidated_weld_data.xlsx",
-    "bytes": 12914451,
-    "sha256": "1c511392ec850b8ce3d63dc13645730451f2d8d446a91cfa841ff95719e2ba3f"
-  },
-  {
     "file": "data/all_curve_data.csv",
     "bytes": 25672081,
     "sha256": "ea78219047d092b307816d4a5a318a8f82dbb0693894173ad6fe92163f1c8b47"
@@ -651,13 +646,13 @@
   },
   {
     "file": "interactive_weld_viewer.html",
-    "bytes": 15705990,
-    "sha256": "71434eb9055fd0275389eb89497a18f68a51a150b30df50bf048a7986eccb2e2"
+    "bytes": 15705916,
+    "sha256": "37a18c8ad13be6fd096cf63e320060cb9348cbbf48a9c79464899d79029a8138"
   },
   {
     "file": "interactive_without_9_35.html",
-    "bytes": 15706061,
-    "sha256": "79f94c9fc476cadd9b10d26802c60205f6c209dc3121040d991fa5f292d628bc"
+    "bytes": 15705982,
+    "sha256": "16aad53cb86175cb82f5425e7bd266930dc0a57c3ecd93a0e5478bac7693f767"
   },
   {
     "file": "porosity_linear_fit.pdf",
@@ -676,8 +671,8 @@
   },
   {
     "file": "porosity_vs_UTS.html",
-    "bytes": 5001,
-    "sha256": "285e5dab3abb69133791130a106cf30d2c09e4a93b7b004031d74ced495d189b"
+    "bytes": 4927,
+    "sha256": "f99ced6fae1f60b952c8ff2ed6c1fea18c1afb40a5f3a13af9774e2f315b1b1b"
   },
   {
     "file": "requirements.txt",
@@ -701,13 +696,13 @@
   },
   {
     "file": "scripts/make_single_html.py",
-    "bytes": 2540,
-    "sha256": "821aa6fa6c84f17b0a37f6f267b8717aedc70417c69581eca4d565d1a57b391c"
+    "bytes": 2484,
+    "sha256": "123c9aeaedd11371625206402130edfbf6465786e64d8dcef7c2831f016acc62"
   },
   {
     "file": "scripts/publish.sh",
-    "bytes": 767,
-    "sha256": "b67b007f752b839f522dda32fdb5f3a464b790872fbad270ea0c7159f6aa1068"
+    "bytes": 739,
+    "sha256": "3ba9dc5edfb3c7f45048c448269acb6f5872d68aadb8d258901c35a999eaed6d"
   },
   {
     "file": "scripts/rebuild.py",
@@ -716,7 +711,7 @@
   },
   {
     "file": "scripts/validate.py",
-    "bytes": 2964,
-    "sha256": "243a0729f2972676decc6c17b21d512a23ebcbe71a6bf38eb3c797ebf7651a3f"
+    "bytes": 2692,
+    "sha256": "ac2626397fe35682fa2607272d6987811042a295cd6cabdad033734ceb736cff"
   }
 ]

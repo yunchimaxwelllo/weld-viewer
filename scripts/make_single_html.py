@@ -33,6 +33,6 @@ assert all(r.get('animation') is None or r['animation']['src'].endswith('.gif') 
 if omit_run11:
  html=html.replace('<h1>UTS vs Porosity</h1>','<h1>UTS vs Porosity · without the 9.35% run</h1>')
  html=html.replace('<title>UTS vs Porosity</title>','<title>What-if: exclude 9.35% porosity run</title>')
- html=html.replace('>Seaborn figure</a>','>Full-dataset figure</a>').replace('>Data workbook</a>','>Full data workbook</a>')
+ html=html.replace('>Seaborn figure</a>','>Full-dataset figure</a>')
 target=p/('interactive_without_9_35.html' if omit_run11 else 'interactive_weld_viewer.html');target.write_text(html)
 print(f'Interactive HTML: {target}, {target.stat().st_size/1e6:.1f} MB; charts and {len(cache)} screenshot assets embedded. Original GIFs remain alongside in assets/.')

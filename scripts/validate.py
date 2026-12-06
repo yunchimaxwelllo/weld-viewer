@@ -1,7 +1,6 @@
 """Check that published plot data, fits, media and selection agree."""
 from pathlib import Path
-import csv, hashlib, json, math, zipfile
-from xml.etree import ElementTree as ET
+import csv, hashlib, json, math
 root=Path(__file__).resolve().parents[1]
 data=json.loads((root/'data/explorer_data.json').read_text())
 selected=list(csv.DictReader((root/'data/selected_runs.csv').open()))
@@ -37,9 +36,6 @@ assert 'UTS vs Porosity' in (root/'porosity_linear_fit.svg').read_text()
 assert all(p.stat().st_size<100*1024*1024 for p in root.rglob('*') if p.is_file() and '.git' not in p.parts)
 print(f'PASS: {len(ids)} selected runs, {len(records)} source runs, independent fit, original media hashes, peak markers and artifact correction.')
 
-with zipfile.ZipFile(root/'consolidated_weld_data.xlsx') as z:
- ns={'m':'http://schemas.openxmlformats.org/spreadsheetml/2006/main'}
- sheet=ET.fromstring(z.read('xl/worksheets/sheet1.xml'));cells={e.attrib['r']:e.findtext('m:v',namespaces=ns) for e in sheet.findall('.//m:c',ns)}
- assert int(float(cells['B9']))==len(ids),'Workbook selection is stale'
- assert math.isclose(float(cells['B7']),r2,rel_tol=1e-11),'Workbook fit is stale'
-print('Workbook selection and cached fit agree with the published data.')
+for name in ["porosity_vs_UTS.html", "interactive_weld_viewer.html", "interactive_without_9_35.html"]:
+ assert "consolidated_weld_data.xlsx" not in (root/name).read_text(), "Workbook download link must stay unpublished"
+print("PASS: public viewers contain no workbook download link.")

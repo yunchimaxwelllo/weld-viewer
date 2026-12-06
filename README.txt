@@ -16,7 +16,7 @@ Keep assets/ alongside the HTML for GIF playback. porosity_vs_UTS.html is
 the lightweight equivalent. index.html forwards to the interactive viewer.
 The plots have no gridlines, no error bars, and no per-dot text labels.
 
-The workbook and CSV exports preserve all 343,720 original curve readings,
+The CSV exports preserve all 343,720 original curve readings,
 including negative stress and zero strain, in raw columns. The established
 analysis selects nonnegative stress where recorded strain >1e-9, with the
 confirmed Run 27 correction. Runs 11, 19, 29 and 34 are additionally excluded at the experimenter’s request on 2026-12-06.
@@ -29,9 +29,11 @@ Rebuild numerical data and Seaborn plot (Python dependencies in requirements.txt
   python scripts/compare_models.py --exclude-run11
   python scripts/make_single_html.py
   python scripts/make_single_html.py --exclude-run11
-To rebuild the workbook with the Artifact Tool JavaScript runtime:
+Optional local-only workbook (excluded from Git publishing):
+To rebuild it with the Artifact Tool JavaScript runtime:
   node scripts/build_workbook.mjs
   python scripts/finalize_workbook.py
+The workbook is not linked or published.
 Then rebuild the HTML and publish.
 Use scripts/publish.sh after reviewing the regenerated files.
 

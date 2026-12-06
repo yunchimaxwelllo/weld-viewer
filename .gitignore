@@ -9,3 +9,6 @@ __pycache__/
 *.pyc
 *.inspect.ndjson
 data/curve_rows.jsonl
+
+# Workbook is local only; do not publish it to GitHub Pages.
+/consolidated_weld_data.xlsx
